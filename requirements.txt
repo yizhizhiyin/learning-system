@@ -1,0 +1,6 @@
+Django
+django-simpleui
+mysqlclient
+Pillow
+numpy
+scikit-learn
